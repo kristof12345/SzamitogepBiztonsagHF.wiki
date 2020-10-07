@@ -1,0 +1,1 @@
+# Szamitogep Biztonság HF tesztelési terv
