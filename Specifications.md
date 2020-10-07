@@ -23,7 +23,7 @@ A szoftverrel szembeni technológiai követelmények a következők:
 ### Biztonsági követelmények és célok
 Mivel a kliensektől és a hálózaton érkező esettleges egyéb kéréseket nem tudjuk kontrollálni, ezért a velük történő interakció bizalmi kérdéseket vet fel. A regisztrációhoz és bejelentkezéshez felhasználói adatok tárolására van szükség, amelyek bizalmas információnak számítanak. Az alkalmazásba feltöltött CAFF képek értéket képviselnek, így megfelelő védelmükről gondoskodni kell. A képekhez fűzött kommentek személyes adatokat tartalmazhatnak, melyeket csak a bejelentkezett felhasználók láthatnak, így ezek hozzáférésvédelméről is gondoskodni kell. A Caff Store és környezetének kapcsolatát az alábbi ábra mutatja be:
 
-![CaffStoreConnections](images/StoreConnections.png)
+![CaffStoreConnections](https://github.com/kristof12345/SzamitogepBiztonsagHF/blob/master/docs/images/StoreConnections.png)
 
 A biztonsági követelményeket 6 kategóriába soroljuk:
 * Confidentiality
@@ -68,7 +68,7 @@ A felhasználók több use-case-ben is kapcsolatba lépnek a rendszerrel: képek
 
 A rendszer komponenseit és azok kapcsolatait az alábbi adatfolyam-diagramm mutatja be:
 
-![DataFlowDiagram](images/DataFlowDiagram.png)
+![DataFlowDiagram](https://github.com/kristof12345/SzamitogepBiztonsagHF/blob/master/docs/images/DataFlowDiagram.png)
 
 ### Támadó modell kidolgozása
 A lehetséges veszélyforrások rendszerezéséhez a STRIDE keretrendszert használtuk, melynek elemei a következők:
@@ -84,19 +84,19 @@ Jogosultsági szint emelése | Egy normál felhasználó illetéktelenül admini
 
 ## Architektúra tervek
 ### A rendszer architektúrája
-![ArchitectureDiagram](images/ArchitectureDiagram.png)
+![ArchitectureDiagram](https://github.com/kristof12345/SzamitogepBiztonsagHF/blob/master/docs/images/ArchitectureDiagram.png)
 
 ### A rendszer viselkedése
 A rendszerrel történő legfontosabb interakciókat az alábbi sekvencia-diagrammok ábrázolják:
 
 ### Regisztráció
-![RegisterSequenceDiagram](images/RegisterSequenceDiagram.png)
+![RegisterSequenceDiagram](https://github.com/kristof12345/SzamitogepBiztonsagHF/blob/master/docs/images/RegisterSequenceDiagram.png)
 
 ### Kép vásárlása
-![BuyImageSequenceDiagram](images/BuyImageSequenceDiagram.png)
+![BuyImageSequenceDiagram](https://github.com/kristof12345/SzamitogepBiztonsagHF/blob/master/docs/images/BuyImageSequenceDiagram.png)
 
 ### Komment hozzáadása
-![CommentSequenceDiagram](images/CommentSequenceDiagram.png)
+![CommentSequenceDiagram](https://github.com/kristof12345/SzamitogepBiztonsagHF/blob/master/docs/images/CommentSequenceDiagram.png)
 
 ### Kép törlése
-![DeleteImageSequenceDiagram](images/DeleteImageSequenceDiagram.png)
+![DeleteImageSequenceDiagram](https://github.com/kristof12345/SzamitogepBiztonsagHF/blob/master/docs/images/DeleteImageSequenceDiagram.png)
