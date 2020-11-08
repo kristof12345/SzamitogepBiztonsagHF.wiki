@@ -24,7 +24,7 @@ We checked some basic cases with Valgrind, no memory handling problems were foun
 ## AFL
 We couldn't do an inspection with 10 cycles, because the execution speed was quite low (appr. 4/sec).
 
-The first inspection took appr. 51 minutes, and 5 unique crashes and 1 unique hang found. We tried those giving these inputs to the program using Valgrind to get more debug information. We have fixed some errors.
+The first inspection took approx. 51 minutes, and 5 unique crashes and 1 unique hang were found. We tried giving these inputs to the program using Valgrind to get more debug information. We have fixed some errors related to memory allocation and input validating.
 
 See the commits for details:
 - [Commit 1](https://github.com/kristof12345/SzamitogepBiztonsagHF/commit/bbd6fae03cf3566d193eb4593c686ca07f963098)
