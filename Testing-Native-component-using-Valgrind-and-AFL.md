@@ -62,3 +62,6 @@ afl_version       : 2.52b
 target_mode       : default
 command_line      : afl-fuzz -i inputs -o out ./CAFFparserBin @@ out
 ```
+### The second inspection
+After fixing the problems that we have found in the first inspection, we run AFL again for appr 56 minutes. No crashes were found, only 2 hangs were found.
+![Result 2](https://github.com/kristof12345/SzamitogepBiztonsagHF/raw/master/docs/images/afl/result2.png)
