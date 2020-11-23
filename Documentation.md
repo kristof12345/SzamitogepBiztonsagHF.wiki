@@ -13,3 +13,14 @@ Az alkalmazás funkciói csak regisztráció és bejelentkezés után érhetőek
 ![Login](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Login1.PNG)
 ### Regisztráció
 ![Registration](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Registration.PNG)
+### Listázás
+![List](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/ListView.PNG)
+### Szűrés és rendezés
+![Search](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/DetailedSearch.PNG)
+### Részletes nézet
+![Details](https://github.com/kristof12345/SzamitogepBiztonsagHF/blob/master/docs/images/client/DetailView.PNG)
+### Vásárlás és letöltés
+![Purchase](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/AfterPurchase.PNG)
+### Feltöltés
+![Upload1](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Upload1.PNG)
+![Upload2](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Upload2.PNG)
