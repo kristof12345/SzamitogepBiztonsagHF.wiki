@@ -12,3 +12,4 @@ Az alkalmazás funkciói csak regisztráció és bejelentkezés után érhetőek
 ### Bejelentkezés
 ![Login](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Login1.PNG)
 ### Regisztráció
+![Registration](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Registration.PNG)
