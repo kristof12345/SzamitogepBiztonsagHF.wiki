@@ -10,17 +10,34 @@ Az alkalmazás funkciói csak regisztráció és bejelentkezés után érhetőek
 ## Fontosabb funkciók
 
 ### Bejelentkezés
+Az alkalmazás ezen oldalon indul el. Itt van lehetőségünk megadni a felhasználónevünket és a jelszavunkat, hogy bejelentkezzünk az alkalmazás keresési és vásárlási felületére. Annak kiválasztására, hogy milyen módon (admin, user) szeretnénk bejelentkezni nincs mód, azt minden esetben a felhasználónév és jelszó páros határozza meg.
+Sikeres adatmegadást követően belép a rendszer, vagy amennyiben hibás valamelyik mező, azt jelzi egy hibaüzenetben. Innen tudunk átváltani az alsó gomb segítségével a regisztrációra.
+
 ![Login](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Login1.PNG)
 ### Regisztráció
+A regisztráció során a felhasználónév és jelszó pároson kívül szükséges a jelszó megerősítése (azonos a két jelszó), valamint egy email cím megadás is. Bármely mező nem megfelelő kitöltése esetén, vagy már létező felhasználó esetén a rendszer jelzi. A képernyőről vissza lehet váltani a bejelentkezés képernyőre manuális, vagy automatikusan, amennyiben a regisztráció sikeres.
+
 ![Registration](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Registration.PNG)
 ### Listázás
+A bejelentkezést követően az egyes CAFF-ok láthatóak felsorolva egymás alatt, kijelezve azok neveit, készítőit és a készítés dátumát. Az alkalmazás felső sorában látható az összes találat száma, itt van lehetőség továbbá új fájl feltöltésére, a kijelentkezésre, valamint a találatok szűrésére.
+
 ![List](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/ListView.PNG)
 ### Szűrés és rendezés
+Ennek megvalósítása egy felugró ablak segítségével történik, ahol tudunk szűrni a CAFF fájl címeré, készítőjére, tudjuk állítani a sorbarendezés típusát és irányát. Ezen felül bepipálható, hogy csak a megvásárolt, vagy pedig csak az ingyenes termékek kerülnek megjelenítésre. Az OK gombra kattintva menthetőek a módosítások. Ezt követően a CAFF-ok automatikusan lefrissülnek.
+
 ![Search](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/DetailedSearch.PNG)
 ### Részletes nézet
+Az egyes CAFF-okra való rányomással lehet megnyitni a részletesebb leírást. Itt is fel vannak sorolva az alapadatok, de kiegészülnek a CAFF egy nagyobb képével, valamint annak hosszával. A lenti képen látható, hogy meg lehet ezt vásárolni 3.14 €-ért, amit egy felugró ablakban meg is kell erősíteni. Ezt követően lesz majd csak lehetőségünk a letöltésre.
+Ezen felül itt találhatóak a kommentek is egymás alatt felsorolva. Itt lehetséges új komment hozzáadása is. Ez is egy felugró ablakban történik, ahol egy maximum 255 karakteres kommentet.
+Az ábrán láthatóak még törlés gombok is. Ezek piros színt kaptak, hogy a fontosságukat jelöljük, viszont csak adminisztrátori módban elérhetőek. Átlag felhasználó a CAFF-ot és a kommenteken nem képes törölni. Törlés esetén a sikeres törlést egy Snackbar jelzi az admin felé.
+
 ![Details](https://github.com/kristof12345/SzamitogepBiztonsagHF/blob/master/docs/images/client/DetailView.PNG)
 ### Vásárlás és letöltés
+Itt már egy megvásárolt CAFF látható. A letöltés gombra kattintva a fájl automatikusan letöltésre kerül a „download”-s mappába, a CAFF nevével. Amennyiben a fájl már egyszer letöltésre került, úgy a név mögé kerül egy „_” és egy szám. Sikeres letöltést követően egy Snackbar jelzi a sikerességet.
+
 ![Purchase](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/AfterPurchase.PNG)
 ### Feltöltés
+A CAFF feltöltésére a listát tartalmazó oldal felső részéről lehet leérni. Itt első lépésként megnyílik az Android beépített fájlkezelője, ahol egy CAFF típusú fájl kiválasztása után megadhatjuk annak címét és árát.  Az Oké gombra kattintva kezdődik meg a feltöltés a szerverre. Amennyiben ez sikeres egy Snackbar jelzi ennek sikersségét.
+
 ![Upload1](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Upload1.PNG)
 ![Upload2](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Upload2.PNG)
