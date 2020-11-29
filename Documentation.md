@@ -43,6 +43,7 @@ A CAFF feltöltésére a listát tartalmazó oldal felső részéről lehet leé
 ![Upload2](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Upload2.PNG)
 
 ## Tesztelés
+A szerver tesztelésére a Postman alkalmazást használtuk, melynek segítségével egyaránt készítettünk teszteseteket az elvárt viselkedés ellenőrzésére és a nemkívánatos use-casek vizsgálatára is. A teszteket két gyűjteménybe osztottuk, az első gyűjtemény a felhasználókezelést, még a második a Caff-ok lekérdezését és törlését, valamint a kommentek kezelését teszteli. A tesztek kimenete az alábbi képeken látható:
 ![User-tests](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/tests/User-tests.PNG)
 
 ![Caff-tests](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/tests/Caff-tests.PNG)
