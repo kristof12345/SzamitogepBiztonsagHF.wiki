@@ -46,6 +46,10 @@ A CAFF feltöltésére a listát tartalmazó oldal felső részéről lehet leé
 # A backend
 ## A szerver felépítése
 A szerveroldali alkalmazást egy .NET Core 3.1-es verziójú ASP.NET Core web API projekttel valósítottuk meg. Az adatok perzisztens tárolásához egy lokális SQL Server Express adatbázist, az objektum-relációs leképzéshez pedig Entity Framework Core-t használtunk. A felhasználókezeléshez és a CAFF fájlok, illetve kommentek kezeléséhez külön kontroller osztályokat hoztunk létre. A kliens-szerver közti adatátvitelhez Request és Response DTO osztályokat vezettünk be. A szerveroldali logikát külön szolgáltatás osztályokba szerveztük és dependency injection segítségével injektáltuk a kontrollerekbe. A globális hibakezeléshez ProblemDetails middleware-t használtunk, így Development környezetben láthatóak a hiba részletei, de Production környezetben ezeket elfedjük, és a megadott státuszkódra képződnek le a kivételek.
+## Az entitások
+![Entitások osztály diagramja](https://github.com/kristof12345/SzamitogepBiztonsagHF/raw/master/docs/images/backend/EntitiesClassDiagram.png)
+## A DTO osztályok
+![DTO-k osztály diagramja](https://github.com/kristof12345/SzamitogepBiztonsagHF/raw/master/docs/images/backend/DTOsClassDiagram.png)
 ## A szerver Swagger dokumentációja
 A szerverhez generálunk Swagger dokumentációt, ami a root címen ("/") érhető el, és a bejelentkezés után a token eltárolható a headerben a jobb felső sarokban lévő Authorize gomb segítségével, így minden végpont kipróbálható.
 ![SwaggerDocumentation](https://github.com/kristof12345/SzamitogepBiztonsagHF/raw/master/docs/images/backend/SwaggerDocumentation.png)
