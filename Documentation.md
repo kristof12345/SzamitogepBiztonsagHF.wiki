@@ -46,7 +46,7 @@ A CAFF feltöltésére a listát tartalmazó oldal felső részéről lehet leé
 A szerveroldali alkalmazást egy .NET Core 3.1-es verziójú ASP.NET Core web API projekttel valósítottuk meg. Az adatok perzisztens tárolásához egy lokális SQL Server Express adatbázist, az objektum-relációs leképzéshez pedig Entity Framework Core-t használtunk. A felhasználókezeléshez és a CAFF fájlok, illetve kommentek kezeléséhez külön kontroller osztályokat hoztunk létre. A kliens-szerver közti adatátvitelhez Request és Response DTO osztályokat vezettünk be. A szerveroldali logikát külön szolgáltatás osztályokba szerveztük és dependency injection segítségével injektáltuk a kontrollerekbe. A globális hibakezeléshez ProblemDetails middleware-t használtunk.
 
 ## A szerver biztonsága
-A szerveroldali autentikáció és autorizáció ASP.NET Identity használtunk.
+A szerveroldali autentikációt és autorizációt ASP.NET Identity-vel valósítottuk meg az általa nyújtott felhasználó és szerepkör osztályokból való származtatással, valamint a megfelelő attribútumok használatával a kontrollerekben.
 
 ## Tesztelés
 A szerver tesztelésére a Postman alkalmazást használtuk, melynek segítségével egyaránt készítettünk teszteseteket az elvárt viselkedés ellenőrzésére és a nemkívánatos use-casek vizsgálatára is. A teszteket két gyűjteménybe osztottuk, az első gyűjtemény a felhasználókezelést, még a második a Caff-ok lekérdezését és törlését, valamint a kommentek kezelését teszteli. A tesztek kimenete az alábbi képeken látható:
