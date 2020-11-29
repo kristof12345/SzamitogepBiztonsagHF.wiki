@@ -41,3 +41,8 @@ A CAFF feltöltésére a listát tartalmazó oldal felső részéről lehet leé
 
 ![Upload1](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Upload1.PNG)
 ![Upload2](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Upload2.PNG)
+
+## Tesztelés
+![User-tests](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/tests/User-tests.PNG)
+
+![Caff-tests](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/tests/Caff-tests.PNG)
