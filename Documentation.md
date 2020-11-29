@@ -1,6 +1,7 @@
-## A rendszer felépítése és felhasznált technológiák
+# A rendszer felépítése és felhasznált technológiák
 A rendszer kliens-szerver architektúrát követ. A kliens biztonságos HTTPS kapcsolaton keresztül kommunikál a szerverrel, amely a kérésekre json formátumú üzenetekkel válaszol. A szerver oldal a felhasználók adatait és a CAFF fájlokhoz tartozó meta információkat (pl.: a feltöltő azonosítója, a kommentek listája, stb.) relációs adatbázisban tárolja. Az Entity Framework ORM keretrendszernek köszönhetően az alkalmazás több adatbázismotorral is kompatibilis, a konkrét technológia konfiguráció segítségével adható meg. A tényleges CAFF fájlok fájlrendszerben tárolódnak. A szerver egy REST API-t nyújt a funkcióinak elérésére, melynek megvalósításához az ASP.Net Core technológiát választottuk. Ezen keresztül van lehetőség a felhasználók kezelésére, a bejelentkezésre és a CAFF fájlok kezelésére valamint kommentek létrehozására is. A kliens oldal megvalósításához egy Android alkalmazást választottunk.
 
+# Az Androidos kliens
 ## Az Androidos kliens felépítése
 Az Android alkalmazás elkészítéséhez a Google által fejlesztett és támogatott Kotlin nyelvet választottuk, mivel lényegesen nagyobb kifejezőerővel bír és gyorsabb fejlesztést tesz lehetővé, mint a korábbi alternatíva, a Java. Az alkalmazás alapvető felépítése az MVVM mintát követi. A **View** mappában található a nézetek létrehozásáért felelős kód. Az alkalmazás egy activity-t tartalmaz, a különböző funkciók különböző fregmenseken érhetők el. A felhasználói interakciókat a **ViewModel** osztályok látják el, valamint a szerverről érkező adatok tárolása is itt történik meg. A VM osztályok** Service**-eket használnak fel a hálózati adatok küldéséhez. A REST alapú kommunikációt a Retrofit könyvtár felhasználásával oldottuk meg. A **Model** osztályok tartalmazzák az hálózaton átküldött és json-be sorosított adatok Kotlin reprezentációját. Ezeket data class formájában implementáltuk.
 
@@ -42,13 +43,14 @@ A CAFF feltöltésére a listát tartalmazó oldal felső részéről lehet leé
 ![Upload1](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Upload1.PNG)
 ![Upload2](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/images/client/Upload2.PNG)
 
+# A backend
 ## A szerver felépítése
 A szerveroldali alkalmazást egy .NET Core 3.1-es verziójú ASP.NET Core web API projekttel valósítottuk meg. Az adatok perzisztens tárolásához egy lokális SQL Server Express adatbázist, az objektum-relációs leképzéshez pedig Entity Framework Core-t használtunk. A felhasználókezeléshez és a CAFF fájlok, illetve kommentek kezeléséhez külön kontroller osztályokat hoztunk létre. A kliens-szerver közti adatátvitelhez Request és Response DTO osztályokat vezettünk be. A szerveroldali logikát külön szolgáltatás osztályokba szerveztük és dependency injection segítségével injektáltuk a kontrollerekbe. A globális hibakezeléshez ProblemDetails middleware-t használtunk.
 
 ## A szerver biztonsága
 A szerveroldali autentikációt és autorizációt ASP.NET Identity-vel valósítottuk meg az általa nyújtott felhasználó és szerepkör osztályokból való származtatással, valamint a megfelelő attribútumok használatával a kontrollerekben.
 
-## Tesztelés
+# Tesztelés
 A szerver tesztelésére a Postman alkalmazást használtuk, melynek segítségével egyaránt készítettünk teszteseteket az elvárt viselkedés ellenőrzésére és a nemkívánatos use-casek vizsgálatára is. A teszteket két gyűjteménybe osztottuk, az első gyűjtemény a felhasználókezelést, még a második a Caff-ok lekérdezését és törlését, valamint a kommentek kezelését teszteli. A tesztek kimenete az alábbi képeken látható:
 ![User-tests](https://raw.githubusercontent.com/kristof12345/SzamitogepBiztonsagHF/master/docs/tests/User-tests.PNG)
 
